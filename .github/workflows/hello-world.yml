@@ -14,6 +14,8 @@ jobs:
     steps: 
       - name: Echo text
         run: echo "Hello, world!"
+      
       - name: Sleep 100s
         run: sleep 60
+        timeout-minutes: 1
     
