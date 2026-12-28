@@ -11,5 +11,5 @@ jobs:
       - name: Echo text
         run: echo "Hello, world!"
       - name: Sleep 100s
-        run: sleep 100
+        run: sleep 60
     
